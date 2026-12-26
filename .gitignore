@@ -1,0 +1,10 @@
+*.log
+*.tmp
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.workbuddy/
+*.key
+.env
